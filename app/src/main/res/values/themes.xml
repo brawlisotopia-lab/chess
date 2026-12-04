@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.ChessOverlay" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#4CAF50</item>
+        <item name="colorPrimaryDark">#388E3C</item>
+        <item name="colorAccent">#81C784</item>
+    </style>
+
+    <style name="Theme.ChessOverlay.Fullscreen" parent="Theme.ChessOverlay">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowBackground">#CC000000</item>
+        <item name="android:windowIsTranslucent">true</item>
+    </style>
+</resources>

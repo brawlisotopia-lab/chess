@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">ChessOverlay</string>
+    <string name="title_main">ChessOverlay (On-Demand)</string>
+    <string name="subtitle_disclaimer">For offline analysis, puzzles, and accessibility. Using in live rated games violates chess.com Fair Play ToS.</string>
+    <string name="btn_grant_overlay">1. Grant Overlay Permission</string>
+    <string name="btn_overlay_granted">1. Overlay Permission Granted ✓</string>
+    <string name="btn_calibrate_board">2. Calibrate Board Rect</string>
+    <string name="btn_start_overlay">3. Start Overlay Service</string>
+    <string name="btn_stop_overlay">Stop Overlay Service</string>
+    <string name="label_side_to_move">Your side (bottom of board):</string>
+    <string name="radio_white">White</string>
+    <string name="radio_black">Black</string>
+    <string name="status_idle">Status: Idle</string>
+    <string name="status_running">Status: Overlay Active</string>
+    <string name="calibration_hint">Drag the corners or edges to align the green box with the 8×8 chess board, then tap Save.</string>
+    <string name="btn_save">Save</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="notification_channel_name">ChessOverlay Service</string>
+    <string name="notification_title">ChessOverlay Active</string>
+    <string name="notification_text">Tap the floating button on your turn for an on-demand hint.</string>
+</resources>
